@@ -1,0 +1,20 @@
+# --- Web server ---
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+
+# --- Vector math (lightweight local vector store, no external DB) ---
+numpy>=1.26
+
+# --- Universal file extraction (PDF, Office, images, html, csv, epub, zip, ...) ---
+markitdown[all]>=0.0.1a3
+
+# --- API calls: chat + embeddings via OpenRouter (free), or local Ollama ---
+requests>=2.31
+
+# --- Local, no-server embeddings (static model, ~1000x faster than a
+# transformer on CPU) - best fit for very large document sets ---
+model2vec>=0.4
+
+# --- Optional: better .rtf handling. Safe to remove if it fails to build. ---
+striprtf>=0.0.26
